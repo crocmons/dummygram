@@ -5,8 +5,8 @@
   "type": "module",
   "homepage": "https://<narayan954>.github.io/<dummygram>/",
   "scripts": {
-    "start": "vite --port=3000",
-    "build": "vite build",
+    "start": "node init && vite --port=3000",
+    "build": "node init && vite build",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
     "preview": "vite preview",
